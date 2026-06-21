@@ -1,0 +1,7 @@
+.env
+*.log
+~$*
+vendor/
+node_modules/
+uploads/profiles/*
+!uploads/profiles/index.php
